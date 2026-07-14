@@ -1,0 +1,10 @@
+opencv-python
+mediapipe
+numpy
+scikit-learn
+scikit-image
+joblib
+matplotlib
+seaborn
+pandas
+tqdm
